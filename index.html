@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ninepatch | Clothes, bags and shoes that go together</title>
+<meta name="description" content="A small women's shop where every piece comes with three more to wear it with.">
+<meta property="og:title" content="Ninepatch | Clothes, bags and shoes that go together">
+<meta property="og:description" content="A small women's shop where every piece comes with three more to wear it with.">
+<meta property="og:image" content="https://ninepatch-jacobjoy.netlify.app/assets/img/share.jpg">
+<meta name="theme-color" content="#faf7ff">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/darker-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="index.html" aria-label="Ninepatch home"><svg viewBox="0 0 27 27" aria-hidden="true"><path fill="#b3001b" d="M0 0h8.2v8.2h-8.2z"/><path fill="#a592db" d="M9 0h8.2v8.2h-8.2z"/><path fill="#e3dd5a" d="M18 0h8.2v8.2h-8.2z"/><path fill="#f29ba1" d="M0 9h8.2v8.2h-8.2z"/><path fill="#2a1230" d="M9 9h8.2v8.2h-8.2z"/><path fill="#0f5f5c" d="M18 9h8.2v8.2h-8.2z"/><path fill="#fec681" d="M0 18h8.2v8.2h-8.2z"/><path fill="#0b4a70" d="M9 18h8.2v8.2h-8.2z"/><path fill="#f0803c" d="M18 18h8.2v8.2h-8.2z"/></svg><span>Ninepatch</span></a>
+<nav class="site-nav" aria-label="Shop"><a href="shop.html">Everything</a><a href="shop.html?type=Dresses">Dresses</a><a href="shop.html?type=Knits%20and%20tops">Knits and tops</a><a href="shop.html?type=Skirts">Skirts</a><a href="shop.html?type=Jackets">Jackets</a><a href="shop.html?type=Bags">Bags</a><a href="shop.html?type=Shoes">Shoes</a></nav>
+<a class="bag-link" id="bag-link" href="bag.html">Bag <b id="bag-count">0</b></a>
+</header>
+<noscript><p style="padding:20px">This demo shop needs JavaScript turned on to show its products.</p></noscript>
+<main id="main">
+<section class="first">
+<div class="q-head patch"><h1>Pick one piece. Wear it with three more.</h1><button id="next-outfit">Show another outfit</button></div>
+<div id="quilt"></div>
+</section>
+<section class="band"><h2>Shop by type</h2><ul id="types"></ul></section>
+<section class="band"><h2>Start with one of these</h2><ul id="picks" class="grid"></ul></section>
+<section class="band"><h2>Or start with a colour</h2><ul id="strips"></ul></section>
+<section class="close"><div class="photo"><img src="assets/img/cloth.webp" alt="Folds of cloth in pink, olive, green, blue and red" loading="lazy" width="1200" height="960"></div>
+<div class="patch" style="--cloth:#e3dd5a"><h2>Twenty-eight pieces. Seven outfits.</h2><p>Open any piece and you will find the three it is worn with, the price of all four, and one button to add them. Standard delivery is $6, and free from $150.</p><a class="btn" href="shop.html">See everything</a></div></section>
+</main>
+<footer>
+<p>Ninepatch is a demo shop. The brand, products and prices are invented, and no order is ever charged or sent.</p>
+<nav aria-label="Help"><a href="info.html#delivery">Delivery</a><a href="info.html#returns">Returns</a><a href="info.html#demo">About this demo</a></nav>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
