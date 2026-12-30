@@ -16,7 +16,7 @@ A women's fashion shop with 28 products in seven outfits. The brand, products an
 
 - **28 pieces in seven outfits.** Names, prices, sizes and outfits all live in one file, so the shop can change without touching the pages.
 - **Colour from the photos.** Most patches take their colour from the photo's own studio backdrop. Text turns dark or white, whichever reads better on that colour.
-- **Plain HTML, CSS and JavaScript.** No framework and no server. I set the direction and built it with AI tools.
+- **Plain HTML, CSS and JavaScript.** No framework and no server.
 - **Checked on the live site.** The bag, sizes, filters, checkout messages, every photo and the text contrast.
 
 ## Things to know
