@@ -4,7 +4,7 @@ A women's fashion shop with 28 products in seven outfits. The brand, products an
 
 ![The home page: a striped dress shown with the bag, loafers and jumper it is worn with](cover.jpg)
 
-**[Open the live site](https://joyandthread-jacobjoy.netlify.app)**
+**[Open the live site](https://techsis-22.github.io/Joy-and-Thread-Fashion-Shop)**
 
 ## What you can do
 
