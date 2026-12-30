@@ -30,7 +30,7 @@ const go=e=>{const c=getComputedStyle(e);if(c.display==='none'||c.visibility==='
  if(!o)return '';
  if(e.matches('header,footer,nav,section,li,form,aside,.patch,.photo,.btn,#types,#picks,#strips,#grid,.group,.method,.selects,#f-type,.views,.chips,#bag-link'))return '<g id="'+name(e.matches('header')?'Header':e.matches('footer')?'Footer':e.matches('nav')?'Navigation':e.matches('.btn')?'Button '+e.textContent:(e.querySelector('h1,h2,b')||e.querySelector('img')||e).textContent||e.querySelector('img')?.alt||e.className)+'">'+o+'</g>';return o};
 const body=go(document.body);return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><defs>'+defs.join('')+'</defs><rect id="Background" width="'+W+'" height="'+H+'" fill="#faf7ff"/>'+body+'</svg>'})`;
-const items=`localStorage.setItem('ninepatch-bag',JSON.stringify([{id:'stripe-dress',size:'M',qty:1},{id:'buckle-bag',size:'One size',qty:1},{id:'suede-loafer',size:'39',qty:2}]))`;
+const items=`localStorage.setItem('joy-and-thread-bag',JSON.stringify([{id:'stripe-dress',size:'M',qty:1},{id:'buckle-bag',size:'One size',qty:1},{id:'suede-loafer',size:'39',qty:2}]))`;
 const S=[['1-home','index.html'],['2-shop','shop.html'],['3-product','product.html?id=stripe-dress'],['4-bag','bag.html'],['5-checkout','checkout.html'],['6-confirmed','checkout.html']];
 mkdirSync('.work/xdcheck',{recursive:true}); const b=await open();
 await Promise.all([[1440,900,'desktop'],[390,844,'phone']].map(async([w,h,k])=>{const p=await b.page(w,h);await p.go('index.html');await p.ev(items);

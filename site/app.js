@@ -15,8 +15,8 @@ const sizeKind = p => p.sizes === SHOES ? 'shoes' : p.sizes === ONE ? 'one' : 'c
 /* Bag: kept in this browser only */
 let memory = [];
 const bag = {
-  get() { try { return (JSON.parse(localStorage.getItem('ninepatch-bag')) || []).filter(i => byId(i.id) && i.qty > 0); } catch { return memory; } },
-  set(items) { memory = items; try { localStorage.setItem('ninepatch-bag', JSON.stringify(items)); } catch { } count(); },
+  get() { try { return (JSON.parse(localStorage.getItem('joy-and-thread-bag')) || []).filter(i => byId(i.id) && i.qty > 0); } catch { return memory; } },
+  set(items) { memory = items; try { localStorage.setItem('joy-and-thread-bag', JSON.stringify(items)); } catch { } count(); },
   add(id, size) { const b = this.get(), row = b.find(i => i.id === id && i.size === size); row ? row.qty = Math.min(row.qty + 1, 9) : b.push({ id, size, qty: 1 }); this.set(b); },
   total() { return this.get().reduce((t, i) => t + byId(i.id).price * i.qty, 0); },
   pieces() { return this.get().reduce((t, i) => t + i.qty, 0); }
@@ -117,7 +117,7 @@ function product() {
   const root = $('#product'); if (!root) return;
   const p = byId(params.get('id'));
   if (!p) { root.innerHTML = '<div class="missing"><h1>We could not find that piece</h1><p>The link may be old or mistyped.</p><a class="btn" href="shop.html">See everything</a></div>'; $('#with').hidden = true; return; }
-  document.title = `${p.name} | Ninepatch`;
+  document.title = `${p.name} | Joy & Thread`;
   root.innerHTML = `
     <div class="views ${big(p)} n${p.pics}">${Array.from({ length: p.pics }, (_, i) => `<div class="photo">${img(p, i + 1, '(max-width:900px) 100vw, 45vw', !i)}</div>`).join('')}</div>
     <form class="patch buy" ${cloth(p.cloth)}>

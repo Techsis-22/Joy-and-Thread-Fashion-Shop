@@ -1,10 +1,10 @@
-# Ninepatch: a demo fashion shop
+# Joy & Thread: a demo fashion shop
 
 A women's fashion shop with 28 products in seven outfits. The brand, products and prices are invented. Checkout is a demo: it takes no payment and sends nothing.
 
 ![The home page: a striped dress shown with the bag, loafers and jumper it is worn with](cover.jpg)
 
-**[Open the live site](https://ninepatch-jacobjoy.netlify.app)**
+**[Open the live site](https://joyandthread-jacobjoy.netlify.app)**
 
 ## What you can do
 
@@ -21,7 +21,7 @@ A women's fashion shop with 28 products in seven outfits. The brand, products an
 
 ## Things to know
 
-- Ninepatch is not a real shop. The brand, products and prices are invented, and no order is charged or sent.
+- Joy & Thread is not a real shop. The brand, products and prices are invented, and no order is charged or sent.
 - The photos are free-licence, from Unsplash and Pixabay. The people in them have no connection with the shop.
 - The phone checks used a phone-sized browser window, not a range of real phones.
 
